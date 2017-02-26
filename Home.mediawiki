@@ -1,4 +1,6 @@
 == Welcome to the Fullstack Application Development with Node.js + Express.js + React.js wiki!==
+'''Instructor: Trayan Iliev'''<br>
+'''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
 === Course Program and Materials ===
 # [http://iproduct.org/wp-content/uploads/2017/02/Fullstack_Node_Express_React.pdf Fullstack Application Development with Node.js + Express.js + React.js Course Program [.PDF]]
