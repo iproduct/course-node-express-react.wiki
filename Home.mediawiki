@@ -28,3 +28,7 @@
 
 # [http://iproduct.org/wp-content/uploads/2017/03/IPT_JS_App_Development_2016_02.pdf Presentation 2: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6]
 
+# [http://iproduct.org/wp-content/uploads/2017/03/IPT_React_2017_03.pdf Presentation 3:Introduction to React.js]
+
+# [http://iproduct.org/wp-content/uploads/2017/03/IPT_React_2017_04.pdf Presentation 4: React in Depth - Components and Events]
+
