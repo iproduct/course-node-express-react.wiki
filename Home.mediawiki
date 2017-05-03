@@ -34,7 +34,7 @@
 
 |}
 
-'''NEW: There will be additional class on 13 May (Saturday) 15.15 - 18.30h in room 107 at FMI.'''
+'''NEW: There will be additional class session on 13 May (Saturday), 15.15 - 18.30h in room 107 at FMI.'''
 
 === Course Program and Materials ===
 # [http://iproduct.org/wp-content/uploads/2017/02/Fullstack_Node_Express_React.pdf Fullstack Application Development with Node.js + Express.js + React.js Course Program [.PDF]]
