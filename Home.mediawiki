@@ -56,7 +56,6 @@
 
 # [http://iproduct.org/wp-content/uploads/2017/03/IPT_React_2017_05.pdf Presentation 5: React Advanced: Immutability & Performance ]
 
-# [http://iproduct.org/wp-content/uploads/2017/05/IPT_React_2017_06.pdf
- Presentation 6: React Routing. Redux. ]
+# [http://iproduct.org/wp-content/uploads/2017/05/IPT_React_2017_06.pdf Presentation 6: React Routing. Redux.]
 
 
