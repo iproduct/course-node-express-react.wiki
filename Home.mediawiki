@@ -58,4 +58,4 @@
 
 # [http://iproduct.org/wp-content/uploads/2017/05/IPT_React_2017_06.pdf Presentation 6: React Routing. Redux.]
 
-
+# [http://iproduct.org/wp-content/uploads/2017/05/IPT_Backend_Node_07.pdf Presentation 7: Event-driven asynchronous programming with Node.js]
