@@ -50,7 +50,7 @@ Please reserve a time slot in tables below.
 # [ https://docs.google.com/document/d/1aZtPP3mraG5evEAZxLR9Uu0vsEnIad8nXcFKwRG055I/edit?usp=sharing Project Summary - example template] - necessary to be discussed face-to-face with instructor during classes and added to  [https://docs.google.com/spreadsheets/d/1zz-fcb0e9mc4RWyX5tL3gi6-6-gFvO05JTU1Q7OpaEE/edit?usp=sharing spreadsheet in Google docs].
 
 
-=== Presentations ===
+=== Lecture Presentations ===
 
 # [http://iproduct.org/wp-content/uploads/2017/02/IPT_JS_App_Development_2016_01.pdf Presentation 1: Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance]
 
