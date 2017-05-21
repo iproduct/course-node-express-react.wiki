@@ -35,7 +35,9 @@
 Please reserve a time slot in tables below.
 |}
 
-'''NEW: There will be additional lesson on 13 May (Saturday), 15.15 - 18.30h, room 107, FMI.'''
+=== Final Exam - Projects Presentations Schedule ===
+# [https://docs.google.com/spreadsheets/d/14hBIqR76PkJkYRGTLmehxMvu0qbt2OyDutvLoQ6PGFM/edit?usp=sharing June 24, 2017 (Saturday)]
+# [https://docs.google.com/spreadsheets/d/1-IkJ6BYCO8Tk3PhmsEcS9Od4c6lM-vRtHjpW1TrlSXs/edit?usp=sharing July 5, 2017 (Wednesday)]
 
 === Course Program and Materials ===
 # [http://iproduct.org/wp-content/uploads/2017/02/Fullstack_Node_Express_React.pdf Fullstack Application Development with Node.js + Express.js + React.js Course Program [.PDF]]
