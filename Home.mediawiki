@@ -31,7 +31,7 @@
 |* 24 June 2017 (Sat), 9.00h, Room 107, FMI 
 * 5 July 2017 (Wed), 9.00, Room 107, FMI
 
-|Final Exam - Course project presentation (Project + Documentation + .PPT Presentation)
+|Final Exam - Course project presentation <br>(Project + Documentation + .PPT Presentation).
 Please reserve a time slot in tables below.
 |}
 
