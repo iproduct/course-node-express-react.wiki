@@ -2,9 +2,6 @@
 '''Instructor: Trayan Iliev'''<br>
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
-=== Test Results ===
-'''[https://docs.google.com/spreadsheets/d/1720074b6i3_CjfIniGMzNwSPC3KkM7woUg3q6hSDTik/edit?usp=sharing Test Results "Client-Server (Fullstack) App Development with Node.js + Express.js + React.js" - 2017]''' 
-
 {| class="wikitable"
 |+ '''Important Dates:'''
 |-
