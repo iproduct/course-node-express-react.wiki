@@ -43,7 +43,7 @@ Please reserve a time slot in tables below.
 # [https://docs.google.com/spreadsheets/d/1-IkJ6BYCO8Tk3PhmsEcS9Od4c6lM-vRtHjpW1TrlSXs/edit?usp=sharing July 5, 2017 (Wednesday)]
 
 === Course Program and Materials ===
-# [http://iproduct.org/wp-content/uploads/2017/02/Fullstack_Node_Express_React.pdf Fullstack Application Development with Node.js + Express.js + React.js Course Program [.PDF]]
+# [http://iproduct.org/wp-content/uploads/2018/02/UchebnaPrograma_Ri-let_Fullstack_Node_Express_React.pdf Fullstack Application Development with Node.js + Express.js + React.js Course Program [.PDF]]
 
 # [https://docs.google.com/document/d/1kyuW5Yd6I43N44dakUqOBM7CscWOdyykmqhEjS3kkHo/edit?usp=sharing Project Evaluation Criteria as .DOCX document in Google Docs (read only)]
 
