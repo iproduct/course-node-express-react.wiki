@@ -54,7 +54,7 @@ Please reserve a time slot in tables below.
 
 # [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2018_01.pdf Presentation 1: Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. Design Patterns]
 
-# [http://iproduct.org/wp-content/uploads/2017/03/IPT_JS_App_Development_2016_02.pdf Presentation 2: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6]
+# [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2016_02.pdf Presentation 2: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6]
 
 # [http://iproduct.org/wp-content/uploads/2017/03/IPT_React_2017_03.pdf Presentation 3: Introduction to React.js]
 
