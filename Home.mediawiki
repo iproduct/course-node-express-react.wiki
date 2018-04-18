@@ -60,7 +60,7 @@ Please reserve a time slot in tables below.
 
 # [http://iproduct.org/wp-content/uploads/2017/03/IPT_React_2017_04.pdf Presentation 4: React in Depth - Components and Events]
 
-# [http://iproduct.org/wp-content/uploads/2017/03/IPT_React_2017_05.pdf Presentation 5: React Advanced: Immutability & Performance ]
+# [http://iproduct.org/wp-content/uploads/2018/04/IPT_React_2018_05.pdf Presentation 5: React Advanced: Immutability & Performance ]
 
 # [http://iproduct.org/wp-content/uploads/2017/05/IPT_React_2017_06.pdf Presentation 6: React Routing. Redux.]
 
