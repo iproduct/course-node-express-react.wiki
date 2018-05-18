@@ -31,7 +31,6 @@
 |* * to be announced FMI
 
 |'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation).
-Please reserve a time slot in tables below.
 |}
 
 <!-- === NEW: Final Exam - Projects Presentations Schedule ===
