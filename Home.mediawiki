@@ -35,7 +35,7 @@
 
 === NEW: Final Exam - Projects Presentations Schedule ===
 
-'''Please choose a date and time slot for Course Project presentation in ONE of the Google Docs tables below:'''
+'''Please choose a time slot for Course Project presentation in the Google Docs table below:'''
 
 # [https://docs.google.com/spreadsheets/d/14hBIqR76PkJkYRGTLmehxMvu0qbt2OyDutvLoQ6PGFM/edit?usp=sharing June 25, 2018 (Monday)]
 
