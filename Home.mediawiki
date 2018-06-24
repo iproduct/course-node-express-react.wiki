@@ -33,6 +33,8 @@
 |'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation).
 |}
 
+=='''IMPORTANT''': [https://docs.google.com/spreadsheets/d/1Bsbt8D2KrsHVddiltYORRuyJXt0xnIGKhmhVE_Lyfgc/edit?usp=sharing FINAL TEST RESULTS - COURSE FULLSTACK NODE EXPRESS REACT 2018] ==
+
 === NEW: Final Exam - Projects Presentations Schedule ===
 
 '''Please choose a time slot for Course Project presentation in the Google Docs table below:'''
