@@ -33,20 +33,13 @@
 |'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation).
 |}
 
-=='''IMPORTANT''': [https://docs.google.com/spreadsheets/d/1Bsbt8D2KrsHVddiltYORRuyJXt0xnIGKhmhVE_Lyfgc/edit?usp=sharing FINAL TEST RESULTS - COURSE FULLSTACK NODE EXPRESS REACT 2018] ==
-
-=== NEW: Final Exam - Projects Presentations Schedule ===
-
-'''Please choose a time slot for Course Project presentation in the Google Docs table below:'''
-
-# [https://docs.google.com/spreadsheets/d/14hBIqR76PkJkYRGTLmehxMvu0qbt2OyDutvLoQ6PGFM/edit?usp=sharing June 25, 2018 (Monday)]
-
 === Course Program and Materials ===
 # [http://iproduct.org/wp-content/uploads/2018/02/UchebnaPrograma_Ri-let_Fullstack_Node_Express_React.pdf Fullstack Application Development with Node.js + Express.js + React.js Course Program [.PDF]]
 
 # [https://docs.google.com/document/d/1kyuW5Yd6I43N44dakUqOBM7CscWOdyykmqhEjS3kkHo/edit?usp=sharing Project Evaluation Criteria as .DOCX document in Google Docs (read only)]
 
-# [ https://docs.google.com/document/d/1aZtPP3mraG5evEAZxLR9Uu0vsEnIad8nXcFKwRG055I/edit?usp=sharing Project Summary - example template] - necessary to be discussed face-to-face with instructor during classes and added to  [https://docs.google.com/spreadsheets/d/1b3vT-UxRgTLZamCqTHYCNeFMFC_J4-JM7eiM4cS801U/edit?usp=sharing spreadsheet in Google docs].
+# [ https://docs.google.com/document/d/1aZtPP3mraG5evEAZxLR9Uu0vsEnIad8nXcFKwRG055I/edit?usp=sharing Project Summary - example template] - necessary to be discussed face-to-face with instructor during classes.
+'''IMPORTANT''': All course participants should submit project proposal, structured according to provided template, by email to the instructor for approval, prior to exam date.
 
 
 === Lecture Presentations ===
