@@ -33,12 +33,15 @@
 |'''Final Exam - Course project presentation''' <br>(Project + Documentation + .PPT Presentation).
 |}
 
-=== Course Program and Materials ===
+=== Course Program ===
 # [http://iproduct.org/wp-content/uploads/2018/02/UchebnaPrograma_Ri-let_Fullstack_Node_Express_React.pdf Fullstack Application Development with Node.js + Express.js + React.js Course Program [.PDF]]
 
+=== Course Projects ===
 # [https://docs.google.com/document/d/1kyuW5Yd6I43N44dakUqOBM7CscWOdyykmqhEjS3kkHo/edit?usp=sharing Project Evaluation Criteria as .DOCX document in Google Docs (read only)]
 
 # [https://docs.google.com/document/d/1OLeRw-ekEQRPHTLmcrt6Ikp_dmJ8aHbP4Tu0-wfAXjo/edit?usp=sharing Project Summary - example template] - necessary to be discussed face-to-face with instructor during classes.
+
+# [https://docs.google.com/spreadsheets/d/17Ucbut_PpHiah84aBMSNbiEX-dnN54L1oj2KSfbfZVw/edit?usp=sharing Spreadsheet for proposing course project using pseudonym]
 
 '''IMPORTANT''': All course participants should prepare project proposal, structured according to provided template, and discuss it with the instructor not later then 3 April 2019. The approved project proposal should be added docs folder of the project repository (GitHub, Bitbucket, etc.), and the link to repository should be added in the following Google Docs table: [https://docs.google.com/document/d/1aZtPP3mraG5evEAZxLR9Uu0vsEnIad8nXcFKwRG055I/edit?usp=sharing Project Summary - example template]
 
