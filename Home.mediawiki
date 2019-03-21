@@ -64,7 +64,7 @@
 
 
 
-=== Reading Resources ===
+=== Resources  and Tutorials ===
 
 # [https://github.com/substack/stream-handbook Node.js Streams Tutorial]
 
