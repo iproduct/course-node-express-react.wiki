@@ -54,9 +54,10 @@
 
 # [http://iproduct.org/wp-content/uploads/2019/03/IPT_Backend_Node_07.pdf Presentation 3: Event-driven asynchronous programming with Node.js]
 
-# [http://iproduct.org/wp-content/uploads/2018/08/Spring_2018_3_1.pdf Presentation 4: Introduction to REST and HATEOAS]
+# [https://www.slideshare.net/manvendraprasad/express-js-56848061 Presentation 4a: Express.js Intro]
+# [https://www.slideshare.net/yashprit1/express-node-js-35689155 Presentation 4b: Express - Node.js]
 
-# [https://www.slideshare.net/manvendraprasad/express-js-56848061 Presentation 5: Express.js Intro]
+#[http://iproduct.org/wp-content/uploads/2018/08/Spring_2018_3_1.pdf Presentation 5: Introduction to REST and HATEOAS]
 
 # [http://iproduct.org/wp-content/uploads/2017/03/IPT_React_2017_03.pdf Presentation 6: Introduction to React.js]
 
