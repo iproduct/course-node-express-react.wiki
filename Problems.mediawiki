@@ -4,7 +4,7 @@
 |* [https://github.com/iproduct/course-node-express-react/wiki/Problems#%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-1-rest-api-for-course-projects-management Задача 1: REST API for Simple Blogging]
 |}
 
-== Homework Problems (Задачи за домашно) ==
+== Problems ==
 
 Задачите трябва да бъдат демонстрирани пред преподавателя '''по време на упражнения'''. За отлична оценка на задачата е необходимо да съберете поне '''60 точки'''.
 
