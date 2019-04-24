@@ -13,9 +13,19 @@
 |Assignment 1: Project Summary
 
 |- 
-| to be announced
+| 24.04.2019
+
+|Problem 1 Solution Demonstration
+
+|- 
+| 08.05.2019
 
 |Homework 1 Solution Demonstration
+
+|- 
+|to be announced
+
+|Problem 2 Solution Demonstration
 
 |- 
 |to be announced
