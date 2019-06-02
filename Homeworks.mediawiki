@@ -1,14 +1,6 @@
-__NOTOC__
-
-{| 
-|===Table of Contents===
-|- 
-|* [https://github.com/iproduct/course-node-express-react/wiki/Homeworks#%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-1-rest-api-for-cooking-recipes Задача 1: REST API for Cooking Recipes]
-|- 
-|* [#%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0-2-cooking-recipes-frontend Задача 2: Cooking Recipes Frontend with React.JS using the REST API]
-|}
-
 == Homework Problems (Задачи за домашно) ==
+
+__TOC__
 
 Задачите трябва да бъдат демонстрирани пред преподавателя '''по време на упражнения'''. За отлична оценка на задачата е необходимо да съберете поне '''105 точки'''.
 
