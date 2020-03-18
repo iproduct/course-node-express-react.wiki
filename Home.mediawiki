@@ -58,13 +58,13 @@
 
 # [http://iproduct.org/wp-content/uploads/2018/03/IPT_JS_App_Development_2018_011.pdf Presentation: Introduction to JavaScript. Object-Oriented and Functional JavaScript. Inheritance. Design Patterns]
 
-# [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2016_02.pdf Presentation: DOM Event Handling. HTTP Client API. HTTP Client Programming with jQuery. Novelties in ECMAScript 6]
+# [http://iproduct.org/wp-content/uploads/2018/02/IPT_JS_App_Development_2016_02.pdf Presentation: DOM Event Handling. HTTP Client APIs. Novelties in ECMAScript 6]
 
 # [https://github.com/iproduct/course-node-express-react/blob/master/docs/IPT_React_2020_04.pdf Presentation: Introduction to React.js - JSX, Components, Events, Forms, Hooks]
 
-# [http://iproduct.org/wp-content/uploads/2018/04/IPT_React_2018_05.pdf Presentation: React Advanced: Immutability & Performance]
+# [https://github.com/iproduct/course-node-express-react/blob/master/docs/React_2020_05.pdf Presentation: React Routing. Redux.]
 
-# [http://iproduct.org/wp-content/uploads/2017/05/IPT_React_2017_06.pdf Presentation: React Routing. Redux.]
+# [http://iproduct.org/wp-content/uploads/2018/04/IPT_React_2018_05.pdf Presentation: React Advanced: Immutability & Performance]
 
 # [http://iproduct.org/wp-content/uploads/2019/03/IPT_Backend_Node_07.pdf Presentation: Event-driven asynchronous programming with Node.js]
 
