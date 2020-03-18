@@ -62,9 +62,11 @@
 
 # [https://github.com/iproduct/course-node-express-react/blob/master/docs/IPT_React_2020_04.pdf Presentation: Introduction to React.js - JSX, Components, Events, Forms, Hooks]
 
-# [https://github.com/iproduct/course-node-express-react/blob/master/docs/React_2020_05.pdf Presentation: React Routing. Redux.]
+# [https://github.com/iproduct/course-node-express-react/blob/master/docs/React_2020_05.pdf Presentation: Client-side Routing with React Router v5]
 
 # [http://iproduct.org/wp-content/uploads/2018/04/IPT_React_2018_05.pdf Presentation: React Advanced: Immutability & Performance]
+
+# [https://github.com/iproduct/course-node-express-react/blob/master/docs/React_2020_05.pdf Presentation: State Management with Redux]
 
 # [http://iproduct.org/wp-content/uploads/2019/03/IPT_Backend_Node_07.pdf Presentation: Event-driven asynchronous programming with Node.js]
 
